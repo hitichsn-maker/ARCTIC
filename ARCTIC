@@ -1,0 +1,117 @@
+/* الخطوط الأساسية */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* الهيدر */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: #0078d7;
+    color: #fff;
+}
+header .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+}
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* الصفحة الرئيسية */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #00c6ff, #0078d7);
+    color: #fff;
+}
+.hero .btn {
+    padding: 12px 25px;
+    background: #fff;
+    color: #0078d7;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+.hero .btn:hover {
+    background: #f0f0f0;
+}
+
+/* الأقسام */
+section {
+    padding: 60px 20px;
+}
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0078d7;
+}
+
+/* خدماتنا */
+.service-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.service-cards .card {
+    background: #f9f9f9;
+    padding: 20px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* الفورم */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+input, select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+form .btn {
+    background: #0078d7;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+form .btn:hover {
+    background: #005ea3;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: #fff;
+}
+
+/* متجاوب */
+@media(max-width:768px){
+    .service-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}

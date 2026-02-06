@@ -1,0 +1,6 @@
+// إرسال بيانات الفورم (مؤقتة، تظهر رسالة فقط)
+document.getElementById("serviceForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("تم استلام طلبك! سنتواصل معك قريبًا.");
+    this.reset();
+});
